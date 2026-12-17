@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Brand your event — Meloclef Beat Tap</title>
+  <meta name="description" content="White-label Meloclef Beat Tap for a South African event, festival, venue, or sponsor. Three transparent rand packages and a live demo link." />
+  <meta name="theme-color" content="#070709" />
+  <link rel="canonical" href="https://marvinmakhabane.github.io/meloclef-beat-tap/pitch.html" />
+  <meta property="og:url" content="https://marvinmakhabane.github.io/meloclef-beat-tap/pitch.html" />
+  <meta property="og:title" content="Brand your event — Meloclef Beat Tap" />
+  <meta property="og:description" content="A white-label tap-to-play game and portrait studio for South African events. Packages from R1,500." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://marvinmakhabane.github.io/meloclef-beat-tap/og-preview.png" />
+  <link rel="icon" href="./favicon.png" type="image/png" />
+  <link rel="stylesheet" href="./css/app.css" />
+</head>
+<body class="pitch">
+  <div class="pitch-wrap">
+    <p class="pitch-logo"><a href="./index.html"><img src="./assets/meloclef-logo.png" alt="Meloclef" /></a></p>
+    <p class="kicker">WHITE-LABEL</p>
+    <h1>Brand your event</h1>
+    <p class="lede">Put your show on Meloclef Beat Tap. Guests tap the beat, make a portrait that says they are going, and land on your ticket link. The game stays free for them.</p>
+
+    <h2>Packages</h2>
+    <p class="fine">Prices are in South African rand. Each package is a branded play link on the same Meloclef Beat Tap engine.</p>
+    <div id="packages" class="packages"></div>
+
+    <h2>Live demo builder</h2>
+    <p class="fine">Type the show. Copy the link. It opens a playable branded game.</p>
+    <form id="demo-form" class="demo-form">
+      <label for="demo-event">Event name</label>
+      <input id="demo-event" name="event" type="text" maxlength="42" placeholder="Summer Fest" autocomplete="off" />
+      <label for="demo-sponsor">Sponsor</label>
+      <input id="demo-sponsor" name="sponsor" type="text" maxlength="42" placeholder="Meloclef Live" autocomplete="off" />
+      <label for="demo-date">Date</label>
+      <input id="demo-date" name="date" type="text" maxlength="32" placeholder="18 Dec" autocomplete="off" />
+      <label for="demo-venue">Venue</label>
+      <input id="demo-venue" name="venue" type="text" maxlength="42" placeholder="Optional" autocomplete="off" />
+      <label for="demo-ticket">Ticket URL</label>
+      <input id="demo-ticket" name="ticket" type="url" inputmode="url" placeholder="https://meloclef.com" autocomplete="off" />
+      <label for="demo-cta">Ticket button</label>
+      <input id="demo-cta" name="cta" type="text" maxlength="24" placeholder="Get Tickets" autocomplete="off" />
+      <label for="demo-accent">Accent color</label>
+      <input id="demo-accent" name="accent" type="color" value="#F96302" />
+      <button type="button" class="btn primary" id="copy-link">Copy link</button>
+    </form>
+    <label for="demo-link">Playable preview</label>
+    <input id="demo-link" type="text" readonly />
+    <p class="pair-links">
+      <a class="btn ghost" id="open-preview" href="./index.html">Open preview</a>
+    </p>
+    <p class="fine" id="copy-note" aria-live="polite"></p>
+
+    <h2>Talk to Meloclef</h2>
+    <div class="stack">
+      <a class="btn primary" id="contact-email" href="mailto:marvin.l.makhabane@gmail.com">Email Meloclef</a>
+      <a class="btn ghost" id="contact-phone" href="tel:+27796512367">079 651 2367</a>
+    </div>
+    <p class="signoff">Meloclef</p>
+    <p class="foot-links">
+      <a class="site-link" href="https://meloclef.com" target="_blank" rel="noopener noreferrer">meloclef.com</a>
+      <a class="sponsor-link" href="./index.html">Back to Beat Tap</a>
+    </p>
+  </div>
+  <script type="module" src="./js/pitch.js"></script>
+</body>
+</html>
